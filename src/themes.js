@@ -14,7 +14,7 @@ export const themes = {
             footer: "This is just the beginning of our beautiful story..."
         },
         assets: {
-            audio: "/John Denver - Annie's Song (Official Audio).mp3"
+            audio: "/annies_song.mp3"
         },
         effect: "hearts"
     },
@@ -33,7 +33,7 @@ export const themes = {
             footer: "Let the celebration begin! 🥂"
         },
         assets: {
-            audio: "/Happy Birthday.mp3"
+            audio: "/happy_birthday.mp3"
         },
         effect: "balloons"
     }
